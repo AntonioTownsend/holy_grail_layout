@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+        header {
+
+            width: 90%;
+
+            height: 100px;
+
+            background-color: #00E02B;
+
+            border: 3px solid black;
+
+            padding: 10px;
+
+            margin: 25px;
+
+        }
+
+
+
+        nav {
+
+            position: fixed;
+
+            width: 90%;
+
+            height: 50px;
+
+            background-color: #12E0C6;
+
+            position: fixed;
+
+            top: 170px;
+
+            left: 35px;
+
+        }
+
+
+
+        article {
+
+            width: 65%;
+
+            height: 200px;
+
+            background-color: #12E080;
+
+            border: 5px solid grey;
+
+            position: relative;
+
+            top: 15px;
+
+        }
+
+
+
+        aside {
+
+            width: 40%;
+
+            height: 420px;
+
+            background-color: #37E012;
+
+            position: absolute;
+
+            left: 50%;
+
+            right: 10%;
+
+            top: 235px;
+
+        }
+
+
+
+        footer {
+
+            width: 100%;
+
+            height: 50px;
+
+            background-color: #00B4E0;
+
+            position: fixed;
+
+            bottom: 0px;
+
+        }
+
+
+
+        .articles {
+
+            position: relative;
+
+            left: 30px;
+
+            top: 45px;
+
+            width: 65%;
+
+            height: 70%;
+
+        }
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <p>This is a header and it doesn't have positioning as it assumes a static position at the top of the page.</p>
+    </header>
+
+    <nav>
+        <p>This is a nav bar and it has fixed positioning to the uppermost position of the viewport, as specified by the top element.</p>
+    </nav>
+
+    <div>
+
+        <div class="articles">
+
+            <article>
+                <p>This article uses relative positioning to the aside bar away from the leftmost part of the viewport.</p>
+            </article>
+
+            <article>
+                <p>This article also uses relative positioning to the aside bar and the article element above it.</p>
+            </article>
+
+        </div>
+
+    <aside>The aside bar uses absolute positioning to the middle portion of the webpage as specified by the left: 50% value. </aside>
+
+    </div>
+
+    <footer>
+        <p>This is the footer and it uses fixed positioning and positioned at the bottom of the webpage at 0px. </p>
+    </footer>
+
+</body>
+</html>
